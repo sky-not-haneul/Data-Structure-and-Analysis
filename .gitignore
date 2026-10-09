@@ -1,0 +1,88 @@
+# Compiled objects
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.elf
+*.d
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+*.su
+
+# Build directories
+build/
+Build/
+cmake-build-*/
+out/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+compile_commands.json
+_deps/
+CMakeUserPresets.json
+
+# Make / Autotools / Ninja
+Makefile.in
+autom4te.cache/
+config.log
+config.status
+.ninja_deps
+.ninja_log
+
+# Package managers
+conan.lock
+conanbuildinfo.*
+vcpkg_installed/
+
+# IDE / Editor
+.vscode/
+.idea/
+.vs/
+*.sln.docstates
+*.suo
+*.user
+*.vcxproj.user
+*.swp
+*~
+.cache/
+.clangd/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
