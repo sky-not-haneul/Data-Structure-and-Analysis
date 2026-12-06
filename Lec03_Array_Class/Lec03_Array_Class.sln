@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Array", "Array\Array.vcxproj", "{413E82F1-F8D8-4836-B1EE-4E7F7381AA98}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ex1_Max1D", "Ex1_Max1D\Ex1_Max1D.vcxproj", "{5DD71C27-BF2E-4D8B-84E6-3126E0E28FD4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ex2_MaxPixel2D", "Ex2_MaxPixel2D\Ex2_MaxPixel2D.vcxproj", "{BF4D76C6-2686-4561-8EA6-C4475DEC71CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{413E82F1-F8D8-4836-B1EE-4E7F7381AA98}.Debug|x64.ActiveCfg = Debug|x64
+		{413E82F1-F8D8-4836-B1EE-4E7F7381AA98}.Debug|x64.Build.0 = Debug|x64
+		{413E82F1-F8D8-4836-B1EE-4E7F7381AA98}.Release|x64.ActiveCfg = Release|x64
+		{413E82F1-F8D8-4836-B1EE-4E7F7381AA98}.Release|x64.Build.0 = Release|x64
+		{5DD71C27-BF2E-4D8B-84E6-3126E0E28FD4}.Debug|x64.ActiveCfg = Debug|x64
+		{5DD71C27-BF2E-4D8B-84E6-3126E0E28FD4}.Debug|x64.Build.0 = Debug|x64
+		{5DD71C27-BF2E-4D8B-84E6-3126E0E28FD4}.Release|x64.ActiveCfg = Release|x64
+		{5DD71C27-BF2E-4D8B-84E6-3126E0E28FD4}.Release|x64.Build.0 = Release|x64
+		{BF4D76C6-2686-4561-8EA6-C4475DEC71CD}.Debug|x64.ActiveCfg = Debug|x64
+		{BF4D76C6-2686-4561-8EA6-C4475DEC71CD}.Debug|x64.Build.0 = Debug|x64
+		{BF4D76C6-2686-4561-8EA6-C4475DEC71CD}.Release|x64.ActiveCfg = Release|x64
+		{BF4D76C6-2686-4561-8EA6-C4475DEC71CD}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
